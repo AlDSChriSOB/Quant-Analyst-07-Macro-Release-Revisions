@@ -1,2 +1,4 @@
-# Quant-Analyst-07-Macro-Release-Revisions
-Point-in-time macro releases and data revisions.
+# Macro release and revision register
+Compare two genuine vintage snapshots for BLS US total nonfarm payrolls (PAYEMS) through the St. Louis Fed's [ALFRED archive](https://alfred.stlouisfed.org/series?seid=PAYEMS). The January 10 and March 7, 2025 downloads cover the same 24 monthly observations from January 2023 to December 2024. All 24 differ; mean absolute change is 408.46 thousand payrolls and the largest absolute difference is September 2024, −711 thousand. This compares two archive states, not adjacent individual releases, model errors, final outcome or revision causal attribution. A point-in-time model must keep an observation-date and vintage dimension.
+
+Use Python 3.10+; `python run.py --test` rebuilds reports from the snapshot without network. `python run.py --refresh --test` downloads both public archive states, validates both vintage headers and exact month alignment, and regenerates the release. The provider series is sourced from BLS. Input snapshots, differenced values, links and provider hashes are available in project results/provenance; missing data are rejected, not filled.

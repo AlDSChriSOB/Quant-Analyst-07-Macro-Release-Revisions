@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?cosd=2023-01-01&coed=2024-12-01&id=PAYEMS&vintage_date=2025-01-10",
+      "sha256": "6668dd5e28847a78928289420e00729d27e626685f28c0483a20b8e8fb6c18b9"
+    },
+    {
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?cosd=2023-01-01&coed=2024-12-01&id=PAYEMS&vintage_date=2025-03-07",
+      "sha256": "92bce5cd55e278ed79f794ce42d6f99ea725c26e0e6eb3a524095cd91db85a49"
+    }
+  ],
+  "findings": {
+    "aligned_months": 24,
+    "revised_months": 24,
+    "mean_absolute_revision_thousands": 408.46,
+    "largest_absolute_revision_month": "2024-09-01",
+    "largest_signed_revision_thousands": -711
+  },
+  "limitations": "BLS total nonfarm payrolls, seasonally adjusted, via the St. Louis Fed ALFRED real-time archive. Two actual vintage snapshots for the same historical dates; the later is not final truth and changes may encompass more than one publication. Not a look-ahead-safe feature unless its vintage is observed by the decision date."
+}
